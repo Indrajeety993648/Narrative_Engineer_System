@@ -28,6 +28,8 @@ A **Narrative Transformation Engine** that reimagines Shakespeare's Romeo & Juli
 ## Quick Start
 
 ```bash
+# Navigate to code folder
+cd Narrative_system
 # Option 1: Direct run (auto-installs dependencies)
 python run.py
 
